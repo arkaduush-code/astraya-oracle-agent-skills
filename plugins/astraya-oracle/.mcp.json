@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "astraya-oracle": {
+      "type": "http",
+      "url": "https://astrayaoracle.com/mcp"
+    }
+  }
+}

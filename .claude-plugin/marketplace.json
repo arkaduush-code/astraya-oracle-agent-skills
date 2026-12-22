@@ -1,0 +1,18 @@
+{
+  "name": "astraya-oracle",
+  "owner": { "name": "Astraya Oracle", "url": "https://astrayaoracle.com" },
+  "metadata": {
+    "description": "Astraya Oracle pay-per-call astrology, tarot, numerology, calendar and ephemeris tools for AI agents: remote MCP server plus an agent skill. Paid with x402 in USDC, no signup or API key.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "astraya-oracle",
+      "source": "./plugins/astraya-oracle",
+      "description": "Connects the Astraya Oracle remote MCP server (https://astrayaoracle.com/mcp) and adds a skill that explains tool discovery, x402 payment and pricing.",
+      "version": "1.0.0",
+      "category": "lifestyle",
+      "homepage": "https://astrayaoracle.com/developers"
+    }
+  ]
+}

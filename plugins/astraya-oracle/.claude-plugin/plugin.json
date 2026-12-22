@@ -1,0 +1,12 @@
+{
+  "name": "astraya-oracle",
+  "version": "1.0.0",
+  "description": "Astraya Oracle astrology, tarot, numerology, calendar and ephemeris tools over MCP: natal charts, horoscopes, synastry, transits, moon phases, Vedic matching and more. Free tool listing; paid tools return x402 payment instructions (USDC on Base, Solana, Polygon, Arbitrum). For entertainment and self-reflection only.",
+  "author": { "name": "Astraya Oracle", "url": "https://astrayaoracle.com" },
+  "homepage": "https://astrayaoracle.com/developers",
+  "repository": "https://github.com/arkaduush-code/astraya-oracle-agent-skills",
+  "license": "MIT",
+  "keywords": ["mcp", "x402", "astrology", "tarot", "numerology", "ephemeris", "pay-per-call"],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://astrayaoracle.com/privacy"
+}
